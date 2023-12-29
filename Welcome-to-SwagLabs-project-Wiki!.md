@@ -2,7 +2,7 @@
 Selenium project created as final exam for QA testing course. Performed automated tests on the website SwagLabs using Java, Maven, TestNG, POM.
 Integrated Development Environment: IntelliJ IDEA
 
-## Test Cases
+# Test Cases
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -59,18 +59,14 @@ td
 	mso-font-charset:0;
 	text-align:center;
 	vertical-align:middle;
-	border:.5pt solid windowtext;
-	white-space:normal;}
+	border:.5pt solid windowtext;}
 .xl65
-	{font-size:12.0pt;
-	font-family:Arial, sans-serif;
+	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
 	vertical-align:middle;
-	border-top:1.0pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
-	border-left:1.0pt solid windowtext;}
+	border:.5pt solid windowtext;
+	white-space:normal;}
 .xl66
 	{font-size:12.0pt;
 	font-family:Arial, sans-serif;
@@ -80,8 +76,18 @@ td
 	border-top:1.0pt solid windowtext;
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;}
+	border-left:1.0pt solid windowtext;}
 .xl67
+	{font-size:12.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl68
 	{font-size:12.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -91,7 +97,7 @@ td
 	border-right:1.0pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;}
-.xl68
+.xl69
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
@@ -100,16 +106,6 @@ td
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:1.0pt solid windowtext;}
-.xl69
-	{font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
-	border-right:1.0pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;
-	white-space:normal;}
 .xl70
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -118,8 +114,18 @@ td
 	border-top:.5pt solid windowtext;
 	border-right:1.0pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;}
+	border-left:.5pt solid windowtext;
+	white-space:normal;}
 .xl71
+	{font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl72
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
@@ -128,7 +134,7 @@ td
 	border-right:.5pt solid windowtext;
 	border-bottom:1.0pt solid windowtext;
 	border-left:1.0pt solid windowtext;}
-.xl72
+.xl73
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
@@ -138,7 +144,7 @@ td
 	border-bottom:1.0pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	white-space:normal;}
-.xl73
+.xl74
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
@@ -155,17 +161,18 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-TC # | Steps | Expected result
--- | -- | --
-1 | 1.   Go to https://www.saucedemo.com/         2. Leave the username field blank     3. In password field enter valid password - secret_sauce     4. Click on LogIn button | User   is not logged in and error message appears: Epic sadface: Username is   required
-2 | 1.   Go to https://www.saucedemo.com/      2. In username field enter valid username - standard_user     3. In password field enter valid password - secret_sauce     4. Click on LogIn button | User is logged in and   PLP page is open
-3 | 1.   Click on Menu button     2. On dropdown menu click on Logout | User   is logged out and returned to LogIn page
-4 | 1.   Click on product sort container     2. In dropdown menu select option Price (low to high) | Products   are sorted by price from low to high
-5 | 1.   Choose any product and click on Add to cart button     2. Click on Shopping cart container     3. Click on Checkout button     4. Enter information in the blank fields     5. Click on Continue button     6. Click on Finish button | Thank   you for your order! message appears
+TC # | TC name | Description | Pre-conditions | Steps | Expected result
+-- | -- | -- | -- | -- | --
+1 | Log In with empty   username field | User   is not able to Log In without filling up username field | - | 1.   Go to https://www.saucedemo.com/               2. Leave the username field blank     3. In password field enter valid password - secret_sauce     4. Click on LogIn button | User   is not logged in and error message appears: Epic sadface: Username is   required
+2 | Valid Standard User   Log In | User   can Log In with valid username and password | - | 1.   Go to https://www.saucedemo.com/      2. In username field enter valid username - standard_user     3. In password field enter valid password - secret_sauce     4. Click on LogIn button | User is logged in and   PLP page is open
+3 | Log Out - User can   log out | User   can log out and is returned to log in screen | User   is already logged in as standard user | 1.   Click on Menu button     2. On dropdown menu click on Logout | User   is logged out and returned to LogIn page
+4 | PLP   - Sorting by Price - Low to High | User   can sort products from low to high price. | User   is already logged in as standard user | 1.   Click on product sort container     2. In dropdown menu select option Price (low to high) | Products   are sorted by price from low to high
+5 | Checkout   - User can successfully buy products | User   can buy products and checkout. | User   is already logged in as standard user | 1.   Choose any product and click on Add to cart button     2. Click on Shopping cart container     3. Click on Checkout button     4. Enter information in the blank fields     5. Click on Continue button     6. Click on Finish button | Thank   you for your order! message appears
 
 
 
 </body>
 
 </html>
+
 
