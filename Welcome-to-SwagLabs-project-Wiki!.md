@@ -3,4 +3,5 @@ Selenium project created as final exam for QA testing course. Performed automate
 Integrated Development Environment: IntelliJ IDEA
 
 Test Cases
-![Test Cases SwagLabs_1](https://github.com/JelenaMrkovic/SwagLabs/assets/154260550/700e596b-5958-45dc-b3eb-90a989660a17)
+
+[Test Cases SwagLabs.xlsx](https://github.com/JelenaMrkovic/SwagLabs/files/13794699/Test.Cases.SwagLabs.xlsx)
