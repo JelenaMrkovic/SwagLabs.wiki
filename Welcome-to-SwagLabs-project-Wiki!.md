@@ -12,4 +12,4 @@ Integrated Development Environment: IntelliJ IDEA
 | 5    | Checkout - User can successfully buy products | User can buy products and checkout.                          | User is already logged in as standard user | 1\. Choose any product and click on Add to cart button<br>2\. Click on Shopping cart container<br>3\. Click on Checkout button<br>4\. Enter information in the blank fields<br>5\. Click on Continue button<br>6\. Click on Finish button | Thank you for your order! message appears                                           |
 
 Test run
-https://app.qase.io/public/report/dd200f7f4c390f91c3b6cfb8b5162235b84f8539
+[SwagLabs TC -Test_run_2023_12_24.pdf](https://github.com/JelenaMrkovic/SwagLabs/files/13794845/SwagLabs.TC.-Test_run_2023_12_24.pdf)
