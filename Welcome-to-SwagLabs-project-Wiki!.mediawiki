@@ -2,6 +2,7 @@
 Selenium project created as final exam for QA testing course. Performed automated tests on the website SwagLabs using Java, Maven, TestNG, POM.
 Integrated Development Environment: IntelliJ IDEA
 
-Test cases
+== Test Cases
+![image](https://github.com/JelenaMrkovic/SwagLabs/assets/154260550/3dfd0db3-7f73-4b4e-89c8-c1f66cfb25a2)
 
-![image](https://github.com/JelenaMrkovic/SwagLabs/assets/154260550/b61acd21-424b-42ab-8540-806d67ba3c9c)
+
