@@ -163,7 +163,7 @@ td
 
 TC # | TC name | Description | Pre-conditions | Steps | Expected result
 -- | -- | -- | -- | -- | --
-1 | Log In with empty   username field | User   is not able to Log In without filling up username field | - | 1.   Go to https://www.saucedemo.com/                     2. Leave the username field blank          3. In password field enter valid password - secret_sauce          4. Click on LogIn button | User   is not logged in and error message appears: Epic sadface: Username is   required
+1 | Log In with empty   username field | User   is not able to Log In without filling up username field | - | 1.   Go to https://www.saucedemo.com/                          2. Leave the username field blank               3. In password field enter valid password - secret_sauce          4. Click on LogIn button | User   is not logged in and error message appears: Epic sadface: Username is   required
 2 | Valid Standard User   Log In | User   can Log In with valid username and password | - | 1.   Go to https://www.saucedemo.com/      2. In username field enter valid username - standard_user     3. In password field enter valid password - secret_sauce     4. Click on LogIn button | User is logged in and   PLP page is open
 3 | Log Out - User can   log out | User   can log out and is returned to log in screen | User   is already logged in as standard user | 1.   Click on Menu button     2. On dropdown menu click on Logout | User   is logged out and returned to LogIn page
 4 | PLP   - Sorting by Price - Low to High | User   can sort products from low to high price. | User   is already logged in as standard user | 1.   Click on product sort container     2. In dropdown menu select option Price (low to high) | Products   are sorted by price from low to high
