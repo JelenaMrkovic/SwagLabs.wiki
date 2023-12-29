@@ -3,7 +3,8 @@ Selenium project created as final exam for QA testing course. Performed automate
 Integrated Development Environment: IntelliJ IDEA
 
 # Test Cases
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -51,42 +52,22 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{text-align:center;
 	vertical-align:middle;}
-.xl64
+.xl66
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
 	vertical-align:middle;
 	border:.5pt solid windowtext;}
-.xl65
+.xl67
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	white-space:normal;}
-.xl66
-	{font-size:12.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
-	border-left:1.0pt solid windowtext;}
-.xl67
-	{font-size:12.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;}
 .xl68
 	{font-size:12.0pt;
 	font-family:Arial, sans-serif;
@@ -94,38 +75,58 @@ td
 	text-align:center;
 	vertical-align:middle;
 	border-top:1.0pt solid windowtext;
-	border-right:1.0pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;}
-.xl69
-	{font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:1.0pt solid windowtext;}
-.xl70
-	{font-family:Arial, sans-serif;
+.xl69
+	{font-size:12.0pt;
+	font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
 	vertical-align:middle;
-	border-top:.5pt solid windowtext;
+	border-top:1.0pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl70
+	{font-size:12.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid windowtext;
 	border-right:1.0pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;
-	white-space:normal;}
+	border-left:.5pt solid windowtext;}
 .xl71
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
 	vertical-align:middle;
 	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:1.0pt solid windowtext;}
+.xl72
+	{font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	white-space:normal;}
+.xl73
+	{font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
 	border-right:1.0pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;}
-.xl72
+.xl74
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
@@ -134,7 +135,7 @@ td
 	border-right:.5pt solid windowtext;
 	border-bottom:1.0pt solid windowtext;
 	border-left:1.0pt solid windowtext;}
-.xl73
+.xl75
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
@@ -144,7 +145,7 @@ td
 	border-bottom:1.0pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	white-space:normal;}
-.xl74
+.xl76
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:center;
@@ -163,7 +164,7 @@ td
 
 TC # | TC name | Description | Pre-conditions | Steps | Expected result
 -- | -- | -- | -- | -- | --
-1 | Log In with empty   username field | User   is not able to Log In without filling up username field | - | 1.   Go to https://www.saucedemo.com/                          2. Leave the username field blank               3. In password field enter valid password - secret_sauce          4. Click on LogIn button | User   is not logged in and error message appears: Epic sadface: Username is   required
+1 | Log In with empty   username field | User   is not able to Log In without filling up username field | - | 1.   Go to https://www.saucedemo.com/              2. Leave the username field   blank                   3. In password field enter valid password - secret_sauce                  4. Click on LogIn button | User   is not logged in and error message appears: Epic sadface: Username is   required
 2 | Valid Standard User   Log In | User   can Log In with valid username and password | - | 1.   Go to https://www.saucedemo.com/      2. In username field enter valid username - standard_user     3. In password field enter valid password - secret_sauce     4. Click on LogIn button | User is logged in and   PLP page is open
 3 | Log Out - User can   log out | User   can log out and is returned to log in screen | User   is already logged in as standard user | 1.   Click on Menu button     2. On dropdown menu click on Logout | User   is logged out and returned to LogIn page
 4 | PLP   - Sorting by Price - Low to High | User   can sort products from low to high price. | User   is already logged in as standard user | 1.   Click on product sort container     2. In dropdown menu select option Price (low to high) | Products   are sorted by price from low to high
@@ -174,5 +175,3 @@ TC # | TC name | Description | Pre-conditions | Steps | Expected result
 </body>
 
 </html>
-
-
